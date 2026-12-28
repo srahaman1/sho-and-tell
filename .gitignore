@@ -1,0 +1,9 @@
+.env
+.env.*
+*.mp4
+*.mov
+*.mkv
+*.wav
+.DS_Store
+Thumbs.db
+desktop.ini
